@@ -83,7 +83,7 @@ Loss Function:
 
 Training and evaluation metrics were logged using [Weights & Biases](https://wandb.ai):
 
-🔗 [WandB Project Link](https://wandb.ai/YOUR_ENTITY/ayna-unet-public) *(replace with your actual link)*
+🔗 [WandB Project Link]([https://wandb.ai/YOUR_ENTITY/ayna-unet-public](https://wandb.ai/pavannekkanti1234-flivo-ai/ayna-unet-public/runs/y381nv0z)) 
 
 - Real-time loss tracking
 - Sample prediction visualizations per epoch
@@ -130,9 +130,9 @@ Outputs:
 
 | ✅ Worked Well                   | ❌ Failure Modes                  |
 |----------------------------------|-----------------------------------|
-| Clean shapes with distinct color | Close shades (e.g., yellow vs green) confused occasionally |
-| Model output sharp and accurate  | Slight border bleeding in some polygons |
-| Color-conditioned generalization | Poor with noisy or occluded input shapes |
+| Clean shapes with distinct color | Slight border bleeding in some polygons |
+| Model output sharp and accurate  | Poor with noisy or occluded input shapes |
+| Color-conditioned generalization | 
 
 **Planned Improvements:**
 - Data augmentation: rotation, scaling, brightness
@@ -171,13 +171,6 @@ Open and run `Ayna_Assignment.ipynb` in **Google Colab**. It:
 
 ---
 
-## 👨‍💻 Author
-
-**Jack Sparrow**  
-🔗 GitHub: [github.com/jack-sparrow](https://github.com/jack-sparrow)  
-📧 Email: jack@example.com
-
----
 
 ## ✅ Deliverables
 
@@ -185,4 +178,4 @@ Open and run `Ayna_Assignment.ipynb` in **Google Colab**. It:
 - [x] Training notebook with wandb tracking
 - [x] Sample visualizations and analysis
 - [x] This `README.md` file
-- [x]wandb project link
+- [x] wandb project link
